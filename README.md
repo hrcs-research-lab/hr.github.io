@@ -1,15 +1,15 @@
 # hr.github.io
-Haranath Rakshit Portfolio Website
 
-https://www.haranathrakshit.com/sitemap.xml
+Official academic portfolio and curriculum vitae dossier for **Haranath Rakshit**.
 
-site:haranathrakshit.com
+- **Website:** https://www.haranathrakshit.com
+- **Sitemap:** https://www.haranathrakshit.com/sitemap.xml
+- **Affiliation:** Department of Computer & System Sciences, Visva-Bharati University, Santiniketan, India
 
-# Haranath Rakshit  
+---
+
+# Haranath Rakshit
 _Ph.D Scholar (Computer Science) · UGC-NET (SRF) · Senior Research Fellow_
-
-🌐 **Website:** https://www.haranathrakshit.com  
-📍 Visva-Bhārati University, Santiniketan, India  
 
 ---
 
@@ -24,78 +24,67 @@ I am a **UGC-NET (SRF) awardee**, author of **IEEE-indexed publications**, and c
 
 ## 🔬 Research Areas
 
-- Edge AI Systems  
-- Data Science & ML 
-- MLOps  
-- Docker–Kubernetes
-- Applied Cryptography  
+- Edge Computing & Low-Latency Architecture
+- Edge AI Systems (TinyML, TinyOL)
+- Edge Deployment (Docker & Zero-Downtime Rollout)
+- Edge Orchestration (Kubernetes, K3s)
+- Applied Cryptography & Secure IoT–Edge Communication
 
 ---
 
-## 📄 Academic Website
+## 📄 Academic Website & Features
 
-This repository hosts the source code for my **official academic portfolio website**:
+This repository hosts the source code for my **official multi-page academic portfolio website**:
 
 👉 **https://www.haranathrakshit.com**
 
-The site presents:
-- Academic & professional journey  
-- Research interests and expertise  
-- Publications, preprints, and datasets  
-- Verified scholarly profiles  
-- Contact and affiliation details  
+### Multi-Page Architecture (`file://` & GitHub Pages Compatible)
 
-The website is:
-- Fully responsive (desktop & mobile)
-- SEO-optimized and Google-indexed
-- Hosted via GitHub Pages with a custom domain
+Built with pure static semantic HTML, modular CSS, and deferred JavaScript with **zero build dependencies**:
 
----
-
-## 🔗 Scholarly & Professional Profiles
-
-- **ORCID:** https://orcid.org/0009-0008-1571-4440  
-- **Google Scholar:** https://scholar.google.com/citations?user=cX0sN8kAAAAJ  
-- **IEEE Xplore:** https://ieeexplore.ieee.org/author/286510739510663  
-- **Scopus:** https://www.scopus.com/authid/detail.uri?authorId=59714848700  
-- **Web of Science:** https://www.webofscience.com/wos/author/record/LZI-1933-2025  
-- **ResearchGate:** https://www.researchgate.net/profile/Haranath-Rakshit  
-- **LinkedIn:** https://www.linkedin.com/in/haranath-rakshit/  
-- **GitHub:** https://github.com/hrcslabs  
+- **`index.html`** — Hero academic profile, research paradigm summary, and dossier chapter gateway
+- **`journey.html`** — Filterable academic & professional chronology (`2011–Present`) and national fellowships/honors
+- **`teaching.html`** — Undergraduate coursework (`2021–2026`), ISERC & Patha-Bhavana outreach, and technical competencies
+- **`research.html`** — 5-stage Edge AI research workflow, Scopus/preprint/dataset/presentation filters, native `<dialog>` BibTeX citation tools, and lazy-loaded WebP verification certificate viewer
+- **`contact.html`** — 16 verified scholarly & developer profiles plus institutional contact details
+- **Global Printable A4 CV Studio** — Mounted across all pages by `assets/js/site-shell.js` with Serif/Sans typography toggle, compact A4 preview, share link, and print layout (`assets/css/print.css`)
 
 ---
 
-## 🛠 Tech Stack (Website)
-
-- HTML5 (semantic & accessible)
-- CSS3 (responsive, modern UI)
-- Vanilla JavaScript
-- GitHub Pages hosting
-- Google Search Console & Schema.org (SEO)
-
----
-
-## 📁 Repository Structure
+## 📂 Repository Structure
 
 ```text
-/
-├── index.html        # Main website page
-├── style.css         # Global & responsive styles
-├── script.js         # Navigation & interaction logic
-├── sitemap.xml       # Search engine sitemap
-├── robots.txt        # Crawl directives
-├── humans.txt        # Author metadata
-└── README.md         # Documentation
-
+hr.github.io-main/
+├── index.html                   # Page 1: Profile & dossier gateway
+├── journey.html                 # Page 2: Academic chronology & honors
+├── teaching.html                # Page 3: University teaching, outreach & competencies
+├── research.html                # Page 4: Research workflow, publications, BibTeX & certificates
+├── contact.html                 # Page 5: Scholarly profiles & institutional contact
+├── CNAME                        # Custom domain configuration (www.haranathrakshit.com)
+├── sitemap.xml                  # XML sitemap covering all 5 pages
+├── Haranath_Rakshit.jpeg        # Portrait asset
+├── hrcs-logo.png                # Favicon & structured-data logo
+├── README.md                    # Project documentation
+└── assets/
+    ├── certificates/            # Watermarked WebP verification copies (loaded on demand)
+    │   ├── ai-hpc-healthcare-2025.webp
+    │   ├── calcon-2024.webp
+    │   ├── icics-2024.webp
+    │   ├── isacc-2025.webp
+    │   └── rstc-2024.webp
+    ├── css/
+    │   ├── styles.css           # Global typography, layout & multi-page UI styles
+    │   └── print.css            # 2-page A4 print styles for CV Studio
+    └── js/
+        ├── bibtex-data.js       # Structured BibTeX citation records
+        ├── site-shell.js        # Shared A4 CV Studio, toast & floating navigation shell
+        └── main.js              # Interactive filters, dialogs, drawer & shell controller
 ```
-
-
 
 ---
 
-## 📜 License
+## 📜 Notice
 
-This repository represents my **personal academic portfolio**.  
 Content may not be reused or redistributed without permission.
 
 ---
