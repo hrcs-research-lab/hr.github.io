@@ -31,10 +31,8 @@
 
     <!-- Modular Stylesheets -->
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="stylesheet" href="assets/css/print.css" media="print">
 
     <!-- Modular Scripts -->
-    <script src="assets/js/site-shell.js" defer></script>
     <script src="assets/js/main.js" defer></script>
 </head>
 <body id="top">
@@ -43,9 +41,8 @@
     <!-- STICKY INSTITUTIONAL HEADER -->
     <header class="site-header" id="site-header">
         <div class="container nav-inner">
-            <a href="index.html" class="brand-mark">
-                <span class="monogram">HR</span>
-                <span class="brand-name">Haranath Rakshit</span>
+            <a href="index.html" class="brand-mark" aria-label="HRCS — Haranath Rakshit Home">
+                <span class="monogram">HRCS</span>
             </a>
 
             <nav class="desktop-nav" aria-label="Primary">
@@ -54,13 +51,9 @@
                 <a href="teaching.html">Teaching</a>
                 <a href="research.html">Research</a>
                 <a href="contact.html" aria-current="page">Contact</a>
-                <button type="button" class="header-cv-btn" data-open-cv>CV (A4)</button>
             </nav>
 
             <div class="header-actions">
-                <button type="button" class="mobile-cv-quick" data-open-cv aria-label="Open Curriculum Vitae">
-                    <span>CV</span>
-                </button>
                 <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false" aria-controls="mobile-drawer">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -220,7 +213,7 @@
                 <strong>Haranath Rakshit</strong> · Ph.D Scholar (Computer Science) &amp; UGC-NET SRF · Visva-Bharati University
             </div>
             <div>
-                Santiniketan, West Bengal, India · <button type="button" class="editorial-link" data-open-cv>Open Printable A4 CV</button>
+                Santiniketan, West Bengal, India · <a href="Haranath_Rakshit_CV.pdf" target="_blank" rel="noopener" class="editorial-link">View CV (PDF)</a>
             </div>
         </div>
     </footer>
